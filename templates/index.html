@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+<head>
+    <meta charset="UTF-8">
+    <title>语音日程助手</title>
+</head>
+
+<body>
+
+<h1>语音驱动的日程助手</h1>
+
+<button id="startBtn">开始语音对话</button>
+<button id="stopBtn" disabled>停止</button>
+
+<p id="status">点击“开始语音对话”按钮，说出你要记录的日程。</p>
+
+<audio id="replyAudio" controls style="display:none;"></audio>
+
+<script src="{{ url_for('static', filename='main.js') }}"></script>
+</body>
+</html>
